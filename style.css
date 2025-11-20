@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fef8ee;
+}
+.container {
+  max-width: 450px;
+  margin: auto;
+  padding: 20px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 10px;
+}
+textarea {
+  width: 100%;
+  padding: 10px;
+}
+pre {
+  background: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 15px;
+  white-space: pre-wrap;
+}
